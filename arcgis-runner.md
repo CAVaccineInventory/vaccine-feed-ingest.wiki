@@ -32,6 +32,14 @@
 
     `arcgis.fetch_geojson("d1a799c7f98e41fb8c6b4386ca6fe014", output_dir, ["ApptOnly2"])`
 
+1. Test your runner by running:
+
+    `poetry run vaccine-feed-ingest fetch <state>/arcgis`
+
+    In our case, this command will look like:
+
+    `poetry run vaccine-feed-ingest fetch al/arcgis`
+
 1. That's it! The arcgis python module (`ingestors/arcgis.py`) will download the locations from each layer. Behind the scenes, it will grab a url like:
 
     `https://opendata.arcgis.com/datasets/<service_item_id>_<layer_id>.geojson`
