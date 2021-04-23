@@ -26,7 +26,7 @@ fi
 
 ```
 
-You can find information on how to find the right ArcGIS feeds and write a `fetch.py` [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/arcgis-runner)
+If you are fetching from an ArcGIS FeatureServer, you can find information on how to find the right feeds and write a fetcher [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer).
 
 ## Parse
 | purpose | inputs | outputs |
@@ -35,7 +35,7 @@ You can find information on how to find the right ArcGIS feeds and write a `fetc
 
 Many sites offer a json feed during the fetch stage, which makes the parse stage simple (the only step is conversion to `ndjson`).
 
-For pure json->ndjson conversion, we offer a shared parser. Details on its usage are coming soon, but for now check out the [`md/arcgis` `parse.yml`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/md/arcgis/parse.yml) which triggers [shared parsing logic](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/_shared/parse.py).
+If you are normalizing from an ArcGIS FeatureServer, you can use the shared parser - find details [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer).
 
 ## Normalize
 | purpose | inputs | outputs |
