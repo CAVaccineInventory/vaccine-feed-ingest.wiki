@@ -155,7 +155,12 @@ If there is not an existing enum value for an authority then create one as a low
 {
   "id": "45748",
   "name": "Rite Aid #05952",
-  "full_address": "1991 Mountain Boulevard, Oakland, CA 94611",
+  "address": {
+    "street1": "1991 Mountain Boulevard",
+    "city": "Oakland",
+    "state": "CA",
+    "zip": "94611",
+  },
 }
 ```
 
