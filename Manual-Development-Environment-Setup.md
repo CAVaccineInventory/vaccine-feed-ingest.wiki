@@ -1,4 +1,4 @@
-`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
+`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner-pipeline-stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
 
 To get started helping out, you first need to set up the `vaccine-feed-ingest` cli. 
 
