@@ -1,6 +1,6 @@
 Every site being processed (e.g., `ca/sf_gov`'s data feed) goes through a three-stage pipeline called a `runner`. After the runner is complete, it gets loaded into our production database.
 
-The stages are intentionally isolated - you can work on as many stages as you want (for example: it is okay to contribute a `fetch` stage but not a `parse` stage).
+The stages are intentionally isolated - you can work on as many stages as you want (for example: it is okay to contribute a `fetch` stage  without a `parse` stage).
 
 ## Fetch
 | purpose | inputs | outputs |
