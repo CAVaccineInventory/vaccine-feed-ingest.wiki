@@ -1,4 +1,4 @@
-`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
+`vaccine-feed-ingest`'s command line tooling is written in Python, but you can contribute [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
 
 To get started helping out, you first need to set up the `vaccine-feed-ingest` cli. 
 
@@ -6,125 +6,12 @@ These instructions assume you have configured `git` on your machine, have [clone
 
 Once you have set up your development environment, see [running `vaccine-feed-ingest`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Run-%60vaccine-feed-ingest%60).
 
-## Setup for Mac
+## Quick Setup on macOS
 
-1. Install `homebrew` if you don't have it:
-
-    ```sh
-    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-    ```
-
-1. Install `python` version `3.9` or higher:
+1.  Run the setup script:
 
     ```sh
-    brew install python@3.9
-    ```
-
-1. *(optional, recommended)* If you need multiple python versions then use `pyenv`:
-
-    ```sh
-    brew install pyenv
-    pyenv install
-    echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.zshrc
-    ```
-
-    If you have an issue, see [pyenv's instructions](https://github.com/pyenv/pyenv#homebrew-on-macos) or skip this step.
-
-1. Install `poetry`
-
-    ```sh
-    brew install poetry
-    ```
-
-1. Install app dependancies with extras for development:
-
-    ```sh
-    poetry install --extras lint
-    ```
-
-    :warning: On some macs there may be an error with a dependency called `Fiona`. If you see something like:
-
-    ```sh
-     Complete output (2 lines):
-     Failed to get options via gdal-config: [Errno 2] No such file or directory: 'gdal-config'
-     A GDAL API version must be specified. Provide a path to gdal-config using a GDAL_CONFIG environment variable or use a GDAL_VERSION environment variable.
-    ```
-
-    Then install `gdal` with:
-
-    ```sh
-    brew install gdal
-    ```
-
-    And try `poetry install --extras lint` again!
-
-1. Test your installation!
-
-    ```sh
-    poetry run vaccine-feed-ingest --help
-    ```
-
-1. *(optional, not recommended)* Install `gcloud` SDK:
-
-    You do not need this unless you are developing against GCS. Google has [detailed instructions](https://cloud.google.com/sdk/docs/install) if you need them.
-
-    In addition to this installation step, you will need to be granted access to our development GCP environment to use this. Most contributors will not need to do this.
-
-    ```sh
-    brew install --cask google-cloud-sdk
-    gcloud init
-    ```
-
-## Setup for Ubuntu/Debian
-
-1. Install required system deps:
-
-    ```sh
-    sudo apt-get install libbz2-dev liblzma-dev libreadline-dev libsqlite3-dev
-    ```
-
-1. Install `python` version `3.9` or higher:
-
-    ```sh
-    sudo-apt install python3.9
-    ```
-
-1. *(optional, recommended)* If you need multiple python versions then use `pyenv`:
-
-    ```sh
-    curl https://pyenv.run | bash
-    ```
-
-    Add `pyenv` to `.bashrc`:
-
-    ```sh
-    export PATH="$HOME/.pyenv/bin:$PATH"
-    eval "$(pyenv init -)"
-    eval "$(pyenv virtualenv-init -)"
-    ```
-
-    Install project python version:
-
-    ```sh
-    pyenv install
-    ```
-
-1. Install `poetry`:
-
-    ```sh
-    curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python -
-    ```
-
-1. Add to `.bashrc`:
-
-    ```sh
-    export PATH="$HOME/.poetry/bin:$PATH"
-    ```
-
-1. Install app dependancies with extras for development:
-
-    ```sh
-    poetry install --extras lint
+    bash ./setup.sh
     ```
 
 1. Test your installation!
@@ -133,13 +20,6 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     poetry run vaccine-feed-ingest --help
     ```
 
-1. *(optional, not recommended)* Install `gcloud` SDK:
+## Advanced / Manual setup
 
-    You do not need this unless you are developing against GCS. Google has [detailed instructions](https://cloud.google.com/sdk/docs/install) if you need them.
-
-    In addition to this installation step, you will need to be granted access to our development GCP environment to use this. Most contributors will not need to do this.
-
-    ```sh
-    curl https://sdk.cloud.google.com | bash
-    gcloud init
-    ```
+If you'd prefer to run commands by hand or are running Linux (or WSL), [check out the advanced setup instructions](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Manual-Development-environment-setup)
