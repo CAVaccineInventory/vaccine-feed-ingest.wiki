@@ -1,4 +1,4 @@
-To get started helping out, you need to set up the `vaccine-feed-ingest` cli. From there, you'll be able to build [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
+To get started helping out, you need to set up the `vaccine-feed-ingest` cli. From there, you'll be able to start writing scraper [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner-pipeline-stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
 
 ## Quick Setup on macOS
 
