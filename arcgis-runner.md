@@ -1,6 +1,10 @@
 # Adding a new ArcGIS runner
 
-1. Copy the [Alabama ArcGIS runner](https://github.com/CAVaccineInventory/vaccine-feed-ingest/tree/main/vaccine_feed_ingest/runners/al/arcgis) to a create a runner for a new state. The directory should be named `runners/<state>/arcgis`.
+## Set up your code
+
+1. Make a new directory for your new state. Unless otherwise specified, the directory should be named `runners/<state>/arcgis` (e.g., `runners/al/arcgis`).
+
+## Find the data
 
 1. Open developer console in your web browser, then open the Network panel
 
@@ -20,19 +24,43 @@
 
     `https://services7.arcgis.com/4RQmZZ0yaZkGR1zy/arcgis/rest/services/ApptOnly2_Public/FeatureServer`
 
-1. Open this url in a web browser. You will see a `Service ItemId` listed. Copy this value. In this example, the Service ItemId is:
+1. Open this url in a web browser. You will see a `Service ItemId` listed. Save this value, you'll need it in a moment. In this example, the Service ItemId is:
 
     `d1a799c7f98e41fb8c6b4386ca6fe014`
 
-1. Add this line to your `runners/<state>/arcgis/fetch.py file:
+1. On the same page, you will see a bullet-point list of `Layers`. Save them, you'll need them in a moment. In this example, there is only one layer:
 
-    `arcgis.fetch_geojson("<service_item_id>", output_dir, ["<layer_name>"])`
+    `ApptOnly2`
 
-    You may have more than one layer that you want to fetch. In our case, this line will look like:
+## Configure `fetch.yml`
 
-    `arcgis.fetch_geojson("d1a799c7f98e41fb8c6b4386ca6fe014", output_dir, ["ApptOnly2"])`
+We offer a shared fetcher - configurable via a `.yml` file - for fetching ArcGIS FeatureServers.
 
-1. Test your runner by running:
+1. In the directory you created (`runners/<state>/arcgis`), create a file called `fetch.yml`
+
+1. Using the following template, update your `fetch.yml`.
+
+    1. Update the `state` key to your state's two-letter abbreviation.
+
+    1. The `arcgis` key is a list of objects, each of which has an `id` key (set to the id from above) and a `layer_names` key (set to a list of layer names from above).
+
+    This is a sample `fetch.yml` for Alabama. Your file may contain fewer (or more!) configurations.
+
+    ```yml
+    ---
+    state: al
+    arcgis:
+    - id: d1a799c7f98e41fb8c6b4386ca6fe014
+      layer_names:
+      - ApptOnly2
+    - id: d677f142234648a1a41b84d94df8e134 # A second feature server
+      layer_names: # this feature server has several layers
+      - Mass Vaccination Sites
+      - Pharmacy Vaccination Sites
+      - FederalPartners
+    ```
+
+1. Test your fetcher by running:
 
     `poetry run vaccine-feed-ingest fetch <state>/arcgis`
 
@@ -48,11 +76,35 @@
 
     `https://opendata.arcgis.com/datasets/51d4c310f1fe4d83a63e2b47acb77898_0.geojson`
 
+## Configure `parse.yml`
 
+We offer a shared parser - configurable via a `.yml` file - for parsing files fetched from ArcGIS FeatureServers.
 
+1. In the directory you created (`runners/<state>/arcgis`), create a file called `parse.yml`
 
+1. Using the following template, update your `parse.yml`.
 
+    1. Update the `state` key to your state's two-letter abbreviation.
 
+    1. Update the `site` key to the name of your directory (probably `arcgis`).
 
+    1. Set the `parser` key to `arcgis_features`.
 
+    This is a sample `parse.yml` for Alabama.
 
+    ```yml
+    ---
+    state: al
+    site: arcgis
+    parser: arcgis_features
+    ```
+
+1. Test your parser by running:
+
+    `poetry run vaccine-feed-ingest parse <state>/arcgis`
+
+    In our case, this command will look like:
+
+    `poetry run vaccine-feed-ingest parse al/arcgis`
+
+1. That's it! We will parse your downloaded data using the shared parser.
