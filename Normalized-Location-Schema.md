@@ -175,6 +175,10 @@ If there is not an existing enum value for an authority then create one as a low
     "state": "CA",
     "zip": "94611",
   },
+  "location": {
+    "latitude": 37.8273167,
+    "longitude": -122.2105179,
+  },
   "contact": [
     {
       "contact_type": "booking",
