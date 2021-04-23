@@ -42,7 +42,7 @@ If you are parsing from an ArcGIS FeatureServer, you can use the shared parser -
 |-|-|-|
 | transform parsed `.ndjson` into the Vaccinate the States schema | _path_ to input directory, _path_ to output directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
 
-Most fields of the schema are optional - fill out as much as you can!
+Most fields of the schema are optional - fill out as much as you can! You can [read more about the normalized schema here](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Normalized-Location-Schema).
 
 Check out [`ak/arcgis` `normalize.py`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
 
