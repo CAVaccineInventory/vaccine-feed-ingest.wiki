@@ -1,4 +1,4 @@
-# Normalized Location Schema
+# Specification
 
 If you are writing the normalize stage in python then you can use the Pydandic schema objects specified at [schema/schema.py](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/schema/schema.py)
 
@@ -85,14 +85,14 @@ If you are writing the normalize stage in python then you can use the Pydandic s
 ```
 
 
-### Contact Type Enum
+## Contact Type Enum
 
 Used in `contact.contact_type`
 
 * booking: For contact information used to book an appointment
 * general: For contact information used to learn general information about facility
 
-### Day Of Week Enum
+## Day Of Week Enum
 
 Used in `opening_hours.days`
 
@@ -105,7 +105,7 @@ Used in `opening_hours.days`
 * sunday
 * public_holidays
 
-### Vaccine Type Enum
+## Vaccine Type Enum
 
 Used in `inventory.vaccine`
 
@@ -114,7 +114,7 @@ Used in `inventory.vaccine`
 * johnson_johnson_janssen
 * oxford_astrazeneca
 
-### Supply Level Enum
+## Supply Level Enum
 
 Used in `inventory.supply_level`
 
@@ -123,7 +123,7 @@ Used in `inventory.supply_level`
 * out_of_stock
 * in_stock
 
-### Organization Enum
+## Organization Enum
 
 Used in `parent_organization.id`
 
@@ -134,7 +134,7 @@ If there is not an existing enum value for an organization then create one as a 
 * rite_aid
 * walgreens
 
-### Authority Enum
+## Authority Enum
 
 Used in `links.authority`
 
@@ -148,9 +148,9 @@ If there is not an existing enum value for an authority then create one as a low
 * vaccinespotter
 * vaccinefinder
 
-## Examples
+# Examples
 
-### Minimal Record
+## Minimal Record
 ```
 {
   "id": "45748",
@@ -164,7 +164,7 @@ If there is not an existing enum value for an authority then create one as a low
 }
 ```
 
-### Typical Record
+## Typical Record
 ```
 {
   "id": "45748",
