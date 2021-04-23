@@ -1,4 +1,4 @@
-Every site being processed (e.g., `ca/sf_gov`'s data feed) goes through a three-stage pipeline called a `runner`.
+Every site being processed (e.g., `ca/sf_gov`'s data feed) goes through a three-stage pipeline called a `runner`. After the runner is complete, it gets loaded into our production database.
 
 The stages are intentionally isolated - you can work on as many stages as you want (for example: it is okay to contribute a `fetch` stage but not a `parse` stage).
 
@@ -43,3 +43,10 @@ For pure json->ndjson conversion, we offer a shared parser. Details on its usage
 Most fields of the schema are optional - fill out as much as you can!
 
 Check out [`ak/arcgis` `normalize.py`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
+
+## Match & Load
+| purpose | inputs | outputs |
+|-|-|-|
+| match normalized `.ndjson` rows with known vaccination locations in our database, or create new locations as needed. | n/a | n/a |
+
+This stage interacts with VIAL - our production **V**accine **I**nformation **A**rchive and **L**ibrary. For each row in the normalized `.ndjson`, match & load attempts to identify if the location is already known. If it is known, link the new information to the known location, so VIAL can serve up to date data. If it is not known, create a new location.
