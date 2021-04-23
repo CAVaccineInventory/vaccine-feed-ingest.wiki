@@ -23,7 +23,10 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     ```sh
     brew install pyenv
     pyenv install
+    echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.zshrc
     ```
+
+    If you have an issue, see [pyenv's instructions](https://github.com/pyenv/pyenv#homebrew-on-macos) or skip this step.
 
 1. Install `poetry`
 
