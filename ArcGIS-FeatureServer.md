@@ -1,4 +1,4 @@
-# Adding a new ArcGIS runner
+# Adding a runner for an ArcGIS FeatureServer
 
 ## Set up your code
 
@@ -108,3 +108,7 @@ We offer a shared parser - configurable via a `.yml` file - for parsing files fe
     `poetry run vaccine-feed-ingest parse al/arcgis`
 
 1. That's it! We will parse your downloaded data using the shared parser.
+
+## Normalize
+
+At this time there is no shared tooling for normalization. Take a look at `runners/ak/arcgis/normalize.py` as a sample!
