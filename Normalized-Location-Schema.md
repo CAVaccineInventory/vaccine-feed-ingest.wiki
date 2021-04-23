@@ -87,14 +87,14 @@ If you are writing the normalize stage in python then you can use the Pydandic s
 
 ### Contact Type Enum
 
-Used in contact.contact_type
+Used in `contact.contact_type`
 
 * booking: For contact information used to book an appointment
 * general: For contact information used to learn general information about facility
 
 ### Day Of Week Enum
 
-Used in opening_hours.days
+Used in `opening_hours.days`
 
 * monday
 * tuesday
@@ -107,7 +107,7 @@ Used in opening_hours.days
 
 ### Vaccine Type Enum
 
-Used in inventory.vaccine
+Used in `inventory.vaccine`
 
 * pfizer_biontech
 * moderna
@@ -116,7 +116,7 @@ Used in inventory.vaccine
 
 ### Supply Level Enum
 
-Used in inventory.supply_level
+Used in `inventory.supply_level`
 
 * less_than_48hrs
 * more_than_48hrs
@@ -125,7 +125,7 @@ Used in inventory.supply_level
 
 ### Organization Enum
 
-Used in parent_organization.id
+Used in `parent_organization.id`
 
 Organizations that have multiple sites that are grouped under the same parent organization. Also called providers in some feeds.
 
@@ -136,7 +136,7 @@ If there is not an existing enum value for an organization then create one as a 
 
 ### Authority Enum
 
-Used in links.authority
+Used in `links.authority`
 
 Organizations, products, websites, etc. that provide an identifier for this specific facility. This is used to match facilities between multiple feeds.
 
