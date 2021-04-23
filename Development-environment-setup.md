@@ -19,8 +19,7 @@ These instructions assume you have configured `git` on your machine, have [clone
     poetry run vaccine-feed-ingest --help
     ```
 
-1. Head on over to [running `vaccine-feed-ingest`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Run-%60vaccine-feed-ingest%60).
-
+1. Head on over to [running `vaccine-feed-ingest`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Run-vaccine-feed-ingest).
 
 ## Advanced / Manual setup
 
