@@ -4,3 +4,9 @@
 1. [Set up a development environment](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Development-environment-setup)
 1. [Read up on how our pipeline works](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner-pipeline-stages)
 1. [Run the pipeline locally](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Run-vaccine-feed-ingest)
+
+## Shared tooling
+
+_Some pre-built tools to help fetch or parse common data types_
+
+1. [Fetch and Parse ArcGIS FeatureServers](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer)
