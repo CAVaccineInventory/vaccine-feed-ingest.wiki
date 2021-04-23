@@ -43,7 +43,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     poetry run vaccine-feed-ingest --help
     ```
 
-1. (optional, not recommended) Install `gcloud` SDK:
+1. *(optional, not recommended)* Install `gcloud` SDK:
 
     You do not need this unless you are developing against GCS. Google has [detailed instructions](https://cloud.google.com/sdk/docs/install) if you need them.
 
@@ -54,7 +54,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     gcloud init
     ```
 
-### Setup Developer Environment for Ubuntu/Debian
+## Setup for Ubuntu/Debian
 
 1. Install required system deps:
 
@@ -112,7 +112,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     poetry run vaccine-feed-ingest --help
     ```
 
-1. (optional, not recommended) Install `gcloud` SDK:
+1. *(optional, not recommended)* Install `gcloud` SDK:
 
     You do not need this unless you are developing against GCS. Google has [detailed instructions](https://cloud.google.com/sdk/docs/install) if you need them.
 
