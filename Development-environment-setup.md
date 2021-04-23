@@ -1,0 +1,122 @@
+`vaccine-feed-ingest`'s cli tool is written in Python, but you can contribute [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
+
+In order to contribute stages, you will need to set up the `vaccine-feed-ingest` cli. The below instructions assume you have configured `git` on your machine, have [cloned this repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), and are working from the root directory of the repo (`cd vaccine-feed-ingest` after cloning).
+
+## Setup for Mac
+
+1. Install `homebrew` if you don't have it:
+
+    ```sh
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    ```
+
+1. Install `python` version `3.9` or higher:
+
+    ```sh
+    brew install python@3.9
+    ```
+
+1. *(optional, recommended)* If you need multiple python versions then use `pyenv`:
+
+    ```sh
+    brew install pyenv
+    pyenv install
+    ```
+
+1. Install `poetry`
+
+    ```sh
+    brew install poetry
+    ```
+
+1. Install app dependancies with extras for development:
+
+    ```sh
+    poetry install --extras lint
+    ```
+
+1. Test your installation!
+
+    ```sh
+    poetry run vaccine-feed-ingest --help
+    ```
+
+1. (optional, not recommended) Install `gcloud` SDK:
+
+    You do not need this unless you are developing against GCS. Google has [detailed instructions](https://cloud.google.com/sdk/docs/install) if you need them.
+
+    In addition to this installation step, you will need to be granted access to our development GCP environment to use this. Most contributors will not need to do this.
+
+    ```sh
+    brew install --cask google-cloud-sdk
+    gcloud init
+    ```
+
+### Setup Developer Environment for Ubuntu/Debian
+
+1. Install required system deps:
+
+    ```sh
+    sudo apt-get install libbz2-dev liblzma-dev libreadline-dev libsqlite3-dev
+    ```
+
+1. Install `python` version `3.9` or higher:
+
+    ```sh
+    sudo-apt install python3.9
+    ```
+
+1. *(optional, recommended)* If you need multiple python versions then use `pyenv`:
+
+    ```sh
+    curl https://pyenv.run | bash
+    ```
+
+    Add `pyenv` to `.bashrc`:
+
+    ```sh
+    export PATH="$HOME/.pyenv/bin:$PATH"
+    eval "$(pyenv init -)"
+    eval "$(pyenv virtualenv-init -)"
+    ```
+
+    Install project python version:
+
+    ```sh
+    pyenv install
+    ```
+
+1. Install `poetry`:
+
+    ```sh
+    curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python -
+    ```
+
+1. Add to `.bashrc`:
+
+    ```sh
+    export PATH="$HOME/.poetry/bin:$PATH"
+    ```
+
+1. Install app dependancies with extras for development:
+
+    ```sh
+    poetry install --extras lint
+    ```
+
+1. Test your installation!
+
+    ```sh
+    poetry run vaccine-feed-ingest --help
+    ```
+
+1. (optional, not recommended) Install `gcloud` SDK:
+
+    You do not need this unless you are developing against GCS. Google has [detailed instructions](https://cloud.google.com/sdk/docs/install) if you need them.
+
+    In addition to this installation step, you will need to be granted access to our development GCP environment to use this. Most contributors will not need to do this.
+
+    ```sh
+    curl https://sdk.cloud.google.com | bash
+    gcloud init
+    ```
