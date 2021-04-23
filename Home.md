@@ -4,8 +4,18 @@
 
 Welcome! Vaccinate The States is a community-driven effort to help Americans learn accurate, up-to-date, verified information about how to get the coronavirus vaccine. By contributing to `vaccine-feed-ingest`, you help gather official data which is compiled - along with other data sources - into a comprehensive map which is shared with the public, made available to other publishers, and made available to public health initiatives.
 
-## Contributing
+## We need your help
 
-We welcome your contributions. See the sidebar on the right to learn about this pipeline, set up your development environment, and get running! Then, check out [the issues for this repo](https://github.com/CAVaccineInventory/vaccine-feed-ingest/issues) to begin.
+Every single day — and every dose — matters in the fight against COVID-19. Similarly, every contribution to this pipeline - even a four line shell script - directly helps get shots into arms.
 
-At Vaccinate The States we operate based on the principle that every single day — and every dose — matters in the fight against covid-19. Similarly, every contribution to this pipeline - even a four line shell script - directly helps get shots into arms.
+It's easy to get up and running.
+
+1. [Find an issue you'd like to help out with](https://github.com/CAVaccineInventory/vaccine-feed-ingest/issues) and add a comment saying that you're going to take it on.
+
+1. [Set up a development environment](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Development-environment-setup).
+
+1. [Read up on how our pipeline works](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner-pipeline-stages).
+
+1. Send a pull request when you've got something ready for review.
+
+1. Pick another open issue to work on.
