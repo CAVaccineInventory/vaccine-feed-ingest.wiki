@@ -2,7 +2,9 @@
 
 # vaccine-feed-ingest
 
-Welcome! Vaccinate The States is a community-driven effort to help Americans learn accurate, up-to-date, verified information about how to get the coronavirus vaccine. By contributing to `vaccine-feed-ingest`, you help gather official data which is compiled - along with other data sources - into a comprehensive map which is shared with the public, made available to other publishers, and made available to public health initiatives.
+Welcome! 
+
+Vaccinate The States is a community-driven effort to help Americans learn accurate, up-to-date information about how to get the coronavirus vaccine. By contributing to `vaccine-feed-ingest`, you can help gather official data which we compile - along with other data sources - into a completely free, comprehensive map we share with the public, other publishers, and public health initiatives.
 
 ## We need your help
 
