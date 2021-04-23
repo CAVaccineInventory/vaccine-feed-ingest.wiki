@@ -35,7 +35,7 @@ If you are fetching from an ArcGIS FeatureServer, you can find information on ho
 
 Many sites offer a json feed during the fetch stage, which makes the parse stage simple (the only step is conversion to `ndjson`).
 
-If you are normalizing from an ArcGIS FeatureServer, you can use the shared parser - find details [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer).
+If you are parsing from an ArcGIS FeatureServer, you can use the shared parser - find details [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer).
 
 ## Normalize
 | purpose | inputs | outputs |
