@@ -40,6 +40,22 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     poetry install --extras lint
     ```
 
+    :warning: On some macs there may be an error with a dependency called `Fiona`. If you see something like:
+
+    ```sh
+     Complete output (2 lines):
+     Failed to get options via gdal-config: [Errno 2] No such file or directory: 'gdal-config'
+     A GDAL API version must be specified. Provide a path to gdal-config using a GDAL_CONFIG environment variable or use a GDAL_VERSION environment variable.
+    ```
+
+    Then install `gdal` with:
+
+    ```sh
+    brew install gdal
+    ```
+
+    And try `poetry install --extras lint` again!
+
 1. Test your installation!
 
     ```sh
