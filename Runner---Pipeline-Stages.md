@@ -1,0 +1,45 @@
+Every site being processed (e.g., `ca/sf_gov`'s data feed) goes through a three-stage pipeline called a `runner`.
+
+The stages are intentionally isolated - you can work on as many stages as you want (for example: it is okay to contribute a `fetch` stage but not a `parse` stage).
+
+## Fetch
+| purpose | inputs | outputs |
+|-|-|-|
+| retrieve raw data from an external source and stores it unmodified | _path_ to output directory | arbitrary file types (`.json`, `.zip`, `.html`, etc.), written to output directory |
+
+We store the unmodified data to allow offline work on the parse and normalize stages, as well as to enable re-processing of the pipeline in the event that bugs are discovered and fixed.
+
+As a sample, here is the fetch stage for `ca/sf_gov`:
+```sh
+#!/usr/bin/env bash
+
+set -Eeuo pipefail
+
+output_dir=""
+if [ -n "${1}" ]; then
+    output_dir="${1}"
+else
+    echo "Must pass an output_dir as first argument"
+fi
+
+(cd "$output_dir" && curl --silent "https://vaccination-site-microservice.vercel.app/api/v1/appointments" -o 'sf_gov.json')
+
+```
+
+## Parse
+| purpose | inputs | outputs |
+|-|-|-|
+| convert raw data to json records, stored as [`ndjson`](http://ndjson.org/) | _path_ to input directory, _path_ to output directory | [`.ndjson`](http://ndjson.org/) files, written to output directory |
+
+Many sites offer a json feed during the fetch stage, which makes the parse stage simple (the only step is conversion to `ndjson`).
+
+For pure json->ndjson conversion, we offer a shared parser. Details on its usage are coming soon, but for now check out the [`md/arcgis` `parse.yml`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/md/arcgis/parse.yml) which triggers [shared parsing logic](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/_shared/parse.py).
+
+## Normalize
+| purpose | inputs | outputs |
+|-|-|-|
+| transform parsed `.ndjson` into the Vaccinate the States schema | _path_ to input directory, _path_ to output directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
+
+Most fields of the schema are optional - fill out as much as you can!
+
+Check out [`ak/arcgis` `normalize.py`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
