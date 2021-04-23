@@ -26,6 +26,8 @@ fi
 
 ```
 
+You can find information on how to find the right ArcGIS feeds and write a `fetch.py` [in our documentation on ArcGIS runners](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/arcgis-runner)
+
 ## Parse
 | purpose | inputs | outputs |
 |-|-|-|
