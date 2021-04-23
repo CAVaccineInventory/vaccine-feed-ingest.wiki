@@ -52,3 +52,5 @@ Check out [`ak/arcgis` `normalize.py`](https://github.com/CAVaccineInventory/vac
 This stage interacts with VIAL - our production **V**accine **I**nformation **A**rchive and **L**ibrary. For each row in the normalized `.ndjson`, match & load attempts to identify if the location is already known. If it is known, link the new information to the known location, so VIAL can serve up to date data. If it is not known, create a new location.
 
 :warning: development on the match & load stage requires access to VIAL. New contributors should focus on one of the prior stages! :warning:
+
+If you are a team member looking for more information about developing on this stage, [see the readme](https://github.com/CAVaccineInventory/vaccine-feed-ingest#production-details).
