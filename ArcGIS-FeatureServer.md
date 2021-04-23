@@ -36,6 +36,12 @@
 
 We offer a shared fetcher - configurable via a `.yml` file - for fetching ArcGIS FeatureServers.
 
+### Example
+
+See [#76](https://github.com/CAVaccineInventory/vaccine-feed-ingest/pull/76) for a sample PR.
+
+### Instructions
+
 1. In the directory you created (`runners/<state>/arcgis`), create a file called `fetch.yml`
 
 1. Using the following template, update your `fetch.yml`.
@@ -79,6 +85,13 @@ We offer a shared fetcher - configurable via a `.yml` file - for fetching ArcGIS
 ## Configure `parse.yml`
 
 We offer a shared parser - configurable via a `.yml` file - for parsing files fetched from ArcGIS FeatureServers.
+
+
+### Example
+
+See [#81](https://github.com/CAVaccineInventory/vaccine-feed-ingest/pull/81) for a sample PR.
+
+### Instructions
 
 1. In the directory you created (`runners/<state>/arcgis`), create a file called `parse.yml`
 
