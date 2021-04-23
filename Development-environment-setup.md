@@ -1,11 +1,18 @@
-`vaccine-feed-ingest`'s command line tooling is written in Python, but you can contribute [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages) in most scripting languages. Currently we run `bash` and `python`, but are open to more!
-
-To get started helping out, you first need to set up the `vaccine-feed-ingest` cli. 
-
-These instructions assume you have configured `git` on your machine, have [cloned this repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), and are working from the root directory of the repo (`cd vaccine-feed-ingest` after cloning).
-
+To get started helping out, you need to set up the `vaccine-feed-ingest` cli. From there, you'll be able to build [pipeline stages](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Runner---Pipeline-Stages). To date, we've built pipeline stages in `bash` and `python`, but aren't dogmatic about it.
 
 ## Quick Setup on macOS
+
+1. Clone the repository:
+    
+   ```sh
+   git clone https://github.com/CAVaccineInventory/vaccine-feed-ingest
+   ```
+
+1.  Navigate to your git checkout
+    
+    ```sh
+    cd vaccine-feed-ingest
+    ```
 
 1.  Run the setup script:
 
