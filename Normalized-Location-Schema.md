@@ -4,14 +4,14 @@ If you are writing the normalize stage in python then you can use the Pydandic s
 
 ```
 {
-  id: str,
-  name: str,
+  id: str as required unique stable id formatted as <source>:<id> e.g. vaccinespotter:7382088
+  name: str as display name of location providing vaccine,
   address: {
-    street1: str,
-    street2: str,
-    city: str,
-    state: str as state initial e.g. CA,
-    zip: str,
+    street1: str as required street address e.g. 111 First Ave.,
+    street2: str e.g. Apt #1,
+    city: str as required city e.g. Oakland,
+    state: str as required capital state initials e.g. CA,
+    zip: str as required 5 digit zip-code e.g. 94607,
   },
   location: {
     latitude: float,
@@ -20,48 +20,51 @@ If you are writing the normalize stage in python then you can use the Pydandic s
   contact: [
     {
       contact_type: str as contact type enum e.g. booking
-      phone: str as (###) ###-###,
-      website: str,
-      email: str,
-      other: str,
+      phone: str as phone number with area code in format (###) ###-###,
+      website: str as website with https prefix e.g. https://facility.com/clinic,
+      email: str as email address e.g. name@facility.com,
+      other: str as free form text e.g. instructions to sign-up in person,
     },
     ...
   ],
-  languages: [str as ISO 639-1 code],
+  languages: [
+    str as ISO 639-1 code for languages spoken e.g. en,
+    ...
+  ],
   opening_dates: [
     {
-      opens: str as iso8601 date,
-      closes: str as iso8601 date,
+      opens: str as date that facility opens in iso8601 format e.g. 2021-04-15,
+      closes: str  as date that facility closes in iso8601 format e.g. 2021-06-15,
     },
     ...
   ],
   opening_hours: [
     {
-      day: str as day of week enum e.g. monday,
-      opens: str as hh:mm,
-      closes: str as hh:mm,
+      day: str as lowercase day of week e.g. monday,
+      opens: str as time with facility opens on this day in format hh:mm,
+      closes: str as time with facility closes on this day in format hh:mm,
     },
     ...
   ],
   availability: {
-    drop_in: bool,
-    appointments: bool,
+    drop_in: bool as flag indicating patients can arrive without an appointment,
+    appointments: bool as flag indicating patients can schedule an appointment,
   },
   inventory: [
     {
-      vaccine: str as vaccine type enum,
-      supply_level: str as supply level enum e.g. more_than_48hrs
+      vaccine: str as vaccine type e.g. pfizer,
+      supply_level: str as supply level enum e.g. more_than_48h,
     },
     ...
   ],
   access: {
-    walk: bool,
-    drive: bool,
-    wheelchair: bool,
+    walk: bool as flag indicating if patients can arrive by walking,
+    drive: bool as flag indicating if patients can arrive by driving,
+    wheelchair: bool as flag indicating if patients can arrive by wheelchair,
   },
   parent_organization: {
-    id: str as parent organization enum e.g. rite_aid,
-    name: str,
+    id: str as parent organization enum running facility e.g. rite_aid,
+    name: str as display name of parent organization running location e.g. Rite Aid,
   },
   links: [
     {
@@ -71,8 +74,11 @@ If you are writing the normalize stage in python then you can use the Pydandic s
     },
     ...
   ],
-  notes: [str, ...],
-  active: bool,
+  notes: [
+    str as free form text with information about location,
+    ...
+  ],
+  active: bool as flag indicating if this location is currently active or is historical,
   source: {
     source: str as source type enum e.g. vaccinespotter,
     id: str as source defined id e.g. 7382088,
