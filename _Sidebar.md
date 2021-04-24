@@ -9,5 +9,6 @@
 
 _Some pre-built tools to help fetch or parse common data types_
 
-1. [Fetch and Parse ArcGIS FeatureServers](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer)
 1. [Parse `.json` to `.ndjson`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/JSON-to-NDJSON-Parser)
+1. [Fetch and Parse ArcGIS FeatureServers](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-FeatureServer)
+1. [Fetch and Parse ArcGIS MapServers](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/ArcGIS-MapServer)
