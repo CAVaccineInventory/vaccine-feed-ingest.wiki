@@ -86,7 +86,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 1. Install `python` version `3.9` or higher:
 
     ```sh
-    sudo-apt install python3.9
+    sudo apt install python3.9
     ```
 
 1. *(optional, recommended)* If you need multiple python versions then use `pyenv`:
