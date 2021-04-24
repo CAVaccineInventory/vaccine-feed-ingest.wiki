@@ -31,7 +31,7 @@ If you are fetching from an ArcGIS FeatureServer, you can find information on ho
 ## Parse
 | purpose | inputs | outputs |
 |-|-|-|
-| convert raw data to json records, stored as [`ndjson`](http://ndjson.org/) | _path_ to input directory, _path_ to output directory | [`.ndjson`](http://ndjson.org/) files, written to output directory |
+| convert raw data to json records, stored as [`ndjson`](http://ndjson.org/) | _path_ to output directory, _path_ to input directory | [`.ndjson`](http://ndjson.org/) files, written to output directory |
 
 Many sites offer a json feed during the fetch stage, which makes the parse stage simple (the only step is conversion to `ndjson`).
 
@@ -40,7 +40,7 @@ If you are parsing from an ArcGIS FeatureServer, you can use the shared parser -
 ## Normalize
 | purpose | inputs | outputs |
 |-|-|-|
-| transform parsed `.ndjson` into our [normalized location schema](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Normalized-Location-Schema) | _path_ to input directory, _path_ to output directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
+| transform parsed `.ndjson` into our [normalized location schema](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Normalized-Location-Schema) | _path_ to output directory, _path_ to input directory | normalized [`.ndjson`](http://ndjson.org/) files, written to output directory |
 
 Most fields of the schema are optional - fill out as much as you can! You can [read more about the normalized schema here](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Normalized-Location-Schema).
 
