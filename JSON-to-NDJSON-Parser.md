@@ -1,5 +1,7 @@
 # Parse `.json` to `.ndjson`
 
+## Simple Case
+
 If your fetched file contains a list of json objects, like this:
 
 ```json
@@ -34,4 +36,41 @@ That's it! Test your parser by running:
 poetry run vaccine-feed-ingest parse <state>/<site>
 ```
 
-If your input file is not a list of JSON objects, the shared parser does not yet work for you. [Please update it](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/_shared/parse.py)!
+## Complex Case
+If your fetched file contains a list of JSON objects nested in other structure, like this:
+
+```json
+[
+  {
+    "notice": "These locations provide covid vaccines.",
+    "locations": [
+      {
+        "name": "VaccinesRUs",
+        "website": "https://www.vaccines-r-us.com"
+      },
+      {
+        "name": "Ye Olde Vaccine Shoppe",
+        "website": "https://the-vaccine-shoppe.com"
+      }
+    ]
+  }
+]
+```
+
+You need to add a list of attributes to traverse to your config under `path:`
+
+```yml
+---
+state: al
+site: arcgis
+parser: json_list
+path:
+- 0 # The 0th item of the array
+- locations # The "location" field for that item
+```
+
+That's it! Test your parser by running:
+
+```
+poetry run vaccine-feed-ingest parse <state>/<site>
+```
