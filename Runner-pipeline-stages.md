@@ -46,6 +46,8 @@ Most fields of the schema are optional - fill out as much as you can! You can [r
 
 Check out [`ak/arcgis` `normalize.py`](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/runners/ak/arcgis/normalize.py) for a sample normalizer.
 
+:warning: If you are normalizing vaccines (`schema.Vaccine`), please normalize them to `pfizer`, `moderna`, or `janssen`. It is okay to leave this field blank if your source data does not have vaccine type information or if it has an ambiguous field like `multiple` or `fpp` ("federal pharmacy partnership").
+
 ## Match & Load
 | purpose | inputs | outputs |
 |-|-|-|
