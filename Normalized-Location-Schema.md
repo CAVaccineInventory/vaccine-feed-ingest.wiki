@@ -1,6 +1,6 @@
 # Specification
 
-If you are writing the normalize stage in python then you can use the Pydandic schema objects specified at [schema/schema.py](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/schema/schema.py)
+If you are writing the normalize stage in python then you can use the Pydantic schema objects specified at [schema/schema.py](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/schema/schema.py)
 
 ```
 {
