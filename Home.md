@@ -12,7 +12,7 @@ Every single day — and every dose — matters in the fight against COVID-19. S
 
 It's easy to get up and running.
 
-1. [Find an issue you'd like to help out with](https://github.com/CAVaccineInventory/vaccine-feed-ingest/issues) and add a comment saying that you're going to take it on.
+1. [Find an issue you'd like to help out with](https://github.com/CAVaccineInventory/vaccine-feed-ingest/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) and add a comment saying that you're going to take it on.
 
 1. [Set up a development environment](https://github.com/CAVaccineInventory/vaccine-feed-ingest/wiki/Development-environment-setup).
 
