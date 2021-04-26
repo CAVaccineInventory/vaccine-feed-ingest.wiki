@@ -8,6 +8,8 @@ Vaccinate The States is a community-driven effort to help Americans learn accura
 
 ## We need your help
 
+[![unassigned issues](https://img.shields.io/github/issues-search/CAVaccineInventory/vaccine-feed-ingest?color=00960F&label=unassigned%20issues&logo=github&query=is%3Aopen%20is%3Aissue%20no%3Aassignee)](https://github.com/CAVaccineInventory/vaccine-feed-ingest/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) [![Current license for vaccine-feed-ingest](https://img.shields.io/github/license/CAVaccineInventory/vaccine-feed-ingest?color=00960F)](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/LICENSE) ![Follow @VaxTheStates on Twitter](https://img.shields.io/twitter/follow/VaxTheStates?label=Follow)
+
 Every single day — and every dose — matters in the fight against COVID-19. Similarly, every contribution to this pipeline - even a four line shell script - directly helps get shots into arms.
 
 It's easy to get up and running.
