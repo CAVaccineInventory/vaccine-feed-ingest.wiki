@@ -81,7 +81,7 @@ If you are writing the normalize stage in python then you can use the Pydantic s
   active: bool as flag indicating if this location is currently active or is historical,
   source: {
     source: str as source type enum e.g. vaccinespotter,
-    id: str as source defined id e.g. 7382088,
+    id: str as source defined id e.g. 7382088, # Note that this is _different_ from the overall id on the record
     fetched_from_uri: str as uri where data was fetched from,
     fetched_at: str as iso8601 datetime (when scraper ran),
     published_at: str as iso8601 datetime (when source claims it updated),
