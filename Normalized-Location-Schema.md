@@ -139,6 +139,7 @@ If there is not an existing enum value for an organization then create one as a 
 
 * rite_aid
 * walgreens
+* walmart
 
 ## Authority Enum
 
