@@ -60,7 +60,7 @@ If you are writing the normalize stage in python then you can use the Pydantic s
   access: {
     walk: bool as flag indicating if patients can arrive by walking,
     drive: bool as flag indicating if patients can arrive by driving,
-    wheelchair: bool as flag indicating if patients can arrive by wheelchair,
+    wheelchair: str enum of yes, partial, no indicating level of service for patients arriving by wheelchair,
   },
   parent_organization: {
     id: str as parent organization enum running facility e.g. rite_aid,
