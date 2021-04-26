@@ -60,7 +60,7 @@ If you are writing the normalize stage in python then you can use the Pydantic s
   access: {
     walk: bool as flag indicating if patients can arrive by walking,
     drive: bool as flag indicating if patients can arrive by driving,
-    wheelchair: str enum of yes, partial, no indicating level of service for patients arriving by wheelchair,
+    wheelchair: str enum of yes, full, partial, no indicating level of service for patients arriving by wheelchair,
   },
   parent_organization: {
     id: str as parent organization enum running facility e.g. rite_aid,
@@ -128,6 +128,15 @@ Used in `inventory.supply_level`
 * more_than_48hrs
 * out_of_stock
 * in_stock
+
+## Wheelchair Access Enum
+
+Used in `access.wheelchair`
+
+* yes - feed indicates there is wheelchair access not sure about level of service
+* full - feed indicates there is full wheelchair access
+* partial - feed indicates there is partial wheelchair access
+* no - feed indicates there is no wheelchair access
 
 ## Organization Enum
 
