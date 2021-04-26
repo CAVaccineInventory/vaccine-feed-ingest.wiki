@@ -2,6 +2,8 @@
 
 If you are writing the normalize stage in python then you can use the Pydantic schema objects specified at [schema/schema.py](https://github.com/CAVaccineInventory/vaccine-feed-ingest/blob/main/vaccine_feed_ingest/schema/schema.py)
 
+Schema is intended to encode the aspects of a location that are stable at at least a daily level. It is not intended to record anything that changes more frequent than daily like appointment slots available.
+
 ```
 {
   id: str as required unique stable id formatted as <source>:<id> e.g. vaccinespotter:7382088
