@@ -126,8 +126,6 @@ Used in `inventory.vaccine`
 
 Used in `inventory.supply_level`
 
-* less_than_48hrs
-* more_than_48hrs
 * out_of_stock
 * in_stock
 
