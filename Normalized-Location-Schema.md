@@ -8,7 +8,7 @@ Schema is intended to encode the aspects of a location that are stable at at lea
 {
   id: str as required unique stable id formatted as <source>:<id> e.g. vaccinespotter:7382088
   name: str as display name of location providing vaccine,
-  address: {
+  address: { # all fields are optional
     street1: str as required street address e.g. 111 First Ave.,
     street2: str e.g. Apt #1,
     city: str as required city e.g. Oakland,
