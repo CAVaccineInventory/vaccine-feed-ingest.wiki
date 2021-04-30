@@ -86,7 +86,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 1. Install `python` version `3.9` or higher:
 
     ```sh
-    sudo apt install python3.9
+    sudo apt install python3.9 python3-pip
     ```
 
 1. *(optional, recommended)* If you need multiple python versions then use `pyenv`:
@@ -112,13 +112,13 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 1. Install `poetry`:
 
     ```sh
-    curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python -
+    curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/install-poetry.py | python -
     ```
 
 1. Add to `.bashrc`:
 
     ```sh
-    export PATH="$HOME/.poetry/bin:$PATH"
+    export PATH="$HOME/.local/bin:$PATH"
     ```
 
 1. Install app dependancies with extras for development:
