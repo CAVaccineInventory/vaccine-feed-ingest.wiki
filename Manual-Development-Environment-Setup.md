@@ -41,8 +41,10 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     ```sh
     poetry install --extras lint
     ```
+    
+    Known problems and fixes: 
 
-    :warning: On some macs there may be an error with a dependency called `Fiona`. If you see something like:
+    - :warning: On some macs there may be an error with a dependency called `Fiona`. If you see something like:
 
     ```sh
      Complete output (2 lines):
@@ -57,6 +59,19 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     ```
 
     And try `poetry install --extras lint` again!
+
+    - :warning: When testing your installation (next step below), if you see an error like this about a dependency called `rtree`:
+
+    ```
+    AttributeError: dlsym(RTLD_DEFAULT, Error_GetLastErrorNum): symbol not found
+    ```
+
+    Then install `spatialindex` with:
+
+    ```sh
+    brew install spatialindex
+    ```
+    And try testing again!
 
 1. Test your installation!
 
