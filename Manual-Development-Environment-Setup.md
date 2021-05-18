@@ -95,7 +95,7 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 1. Install required system deps:
 
     ```sh
-    sudo apt-get install libbz2-dev liblzma-dev libreadline-dev libsqlite3-dev
+    sudo apt-get install libbz2-dev liblzma-dev libreadline-dev libsqlite3-dev pdftohtml
     ```
 
 1. Install `python` version `3.9` or higher:
