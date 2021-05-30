@@ -1,6 +1,6 @@
 Every site being processed (e.g., `ca/sf_gov`'s data feed) goes through a three-stage pipeline called a `runner`. After the runner is complete, it gets loaded into our production database.
 
-This pipeline is intended to collect stable information about locations that provide vaccinations. This system does not process real-time information that changes more frequently than daily like appointment slots available.
+This pipeline is intended to collect stable information about locations that provide vaccinations. This system does not process real-time information that changes more frequently than daily (like available appointment time slots).
 
 The stages are intentionally isolated - you can work on as many stages as you want (for example: it is okay to contribute a `fetch` stage  without a `parse` stage).
 
