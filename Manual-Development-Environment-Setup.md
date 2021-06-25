@@ -161,5 +161,5 @@ Once you have set up your development environment, see [running `vaccine-feed-in
 
 ## Setup for windows
 
-WSL is probably your best bet
+[WSL](https://www.omgubuntu.co.uk/how-to-install-wsl2-on-windows-10) is probably your best bet
 
