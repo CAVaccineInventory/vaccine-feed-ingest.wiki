@@ -158,3 +158,12 @@ Once you have set up your development environment, see [running `vaccine-feed-in
     curl https://sdk.cloud.google.com | bash
     gcloud init
     ```
+
+## Setup for windows
+
+this is probably partial and is based on trial and error so some knowledge of what you are doing is probably advisable since the 
+
+1. install git bash from https://git-scm.com/. this will allow you to open a bash shell and type commands
+1. make sure you have the repository cloned and are inside the folder for it 
+1. check you are running python 3.9 using `python3 --version`. i think git bash comes with python3.9 so its probably good
+
