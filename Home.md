@@ -1,3 +1,7 @@
+# Vaccinate The States has shut down as of August 2, 2021. [Learn more &#8594;](https://blog.vaccinateca.com/vaccinate-the-states-is-winding-down)
+
+This wiki is preserved as an archive.
+
 ![A doctor in a lab coat holding a syringe standing next to the Vaccinate the States logo and the text "vaccine-feed-ingest: Help us aggregate vaccination clinic location information."](https://repository-images.githubusercontent.com/355024616/e3caee00-9cab-11eb-8fc0-764d21ffc736)
 
 # vaccine-feed-ingest
